@@ -152,6 +152,8 @@ class MeshConverter:
 
                 else:
                     layer_index = special_layer_map[mesh_set.mesh_slot_name]
+            else:
+                layer_index = mesh_set.mesh_slot_type
 
             set_slot_indices.extend([layer_index] * mesh_set.size)
 
